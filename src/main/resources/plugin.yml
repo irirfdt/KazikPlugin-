@@ -1,1 +1,10 @@
+name: KazikPlugin
+version: 1.0
+main: com.example.kazik.KazikPlugin
+api-version: '1.21'
+description: Магический сундук, превращающийся в случайное оружие на 30 секунд
+commands:
+  kazik:
+    description: Получить Магический сундук
+    usage: /kazik
 
